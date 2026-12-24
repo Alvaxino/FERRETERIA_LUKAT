@@ -1,0 +1,6 @@
+{
+  "servidorBD": "localhost",
+  "puertoBD": 14330,
+  "baseDatos": "BD_FerreteriaLUKAT",
+  "puertoWeb": 3000
+}

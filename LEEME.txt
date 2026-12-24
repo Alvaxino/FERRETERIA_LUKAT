@@ -1,0 +1,22 @@
+PROYECTO FINAL IS-382 - GRUPO 6 - FERRETERIA LUKAT SAC
+Sistema de Gestion de una Ferreteria con Control de Acceso y Auditoria
+
+ORDEN DE EJECUCION (SQL Server Management Studio, conectado como sysadmin):
+  01_Creacion_BD_Esquemas_Tablas.sql      BD, 5 esquemas, 12 tablas, indices, datos
+  02_Programacion_Servidor.sql            funciones, vistas, procedimientos, trigger
+  03_Seguridad_Roles_Permisos.sql         logins, usuarios, roles, permisos, mascaras
+  04_Auditoria_Trazabilidad.sql           triggers de auditoria + SQL Server Audit
+  05_Transacciones_ACID.sql               COMMIT, ROLLBACK, consistencia
+  06a / 06b Concurrencia                  abrir ambos; F5 en 06a y luego F5 en 06b (antes de 30 s)
+  07_Pruebas_Seguridad_Especializacion.sql accesos permitidos y rechazados por rol
+  08_Backup_Recuperacion.sql              politica, backups, fallo simulado, restauracion
+  09_Mantenimiento_Optimizacion.sql       CHECKDB, indices, estadisticas, planes (Ctrl+M)
+
+APLICACION: carpeta app -> doble clic en Iniciar_LUKAT_App.bat
+  Usuarios de laboratorio (cambiar en produccion):
+    u_admin_lhuaman     Lukat#Admin2026      (ADMINISTRADOR)
+    u_cajero_ktineo     Lukat#Caja2026       (CAJERO)
+    u_cajero_jcardenas  Lukat#Caja2026b      (CAJERO)
+    u_almacen_egamboa   Lukat#Almacen2026    (ALMACENERO)
+    u_auditor           Lukat#Audit2026      (AUDITOR)
+  Requiere autenticacion mixta (SQL Server y Windows) en la instancia.
